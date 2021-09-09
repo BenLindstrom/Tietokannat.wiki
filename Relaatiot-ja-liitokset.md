@@ -37,7 +37,7 @@ Monta-moneen-relaatio on kielletty. Se puretaan kahdeksi yksi-moneen-relaatioksi
 
 Seuraavassa kuvassa on esimerkki relaation purkamisesta kahdeksi yksi-moneen relaatioksi:
 
-![](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/5_valittavakasite.png)
+![Välittäväkäsite](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/5_valittavakasite.png)
 
 
 
