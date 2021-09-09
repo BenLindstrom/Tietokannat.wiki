@@ -1,7 +1,13 @@
 # Relaatiot
 SQL-pohjaisissa tietokannoissa taulut liitetään toisiinsa relaatioiden avulla. Tämän tarkoituksena on varmistaa tietokanna tietojen järkevyys. Tästä käytetään nimitystä eheys (integrity). Tarkkaan ottaen taulujen yhteydessä puhutaan viite-eheydestä (referential integrity). Relaatiot syntyvät ns. normalisoinnin tuloksena  (normalization).
 
-Relaatiokaavion tulkinta
+## Relaatiokaavion tulkinta
+Relaatiot piirretään taulujen välille käyttäen vakiintunutta kuvaustapaa. Joissakin tietokannan hallintajärjestelmissä käytetään poikkeavia symboleita,
+mutta niiden käytön oppii nopeasti, kun standardikuvaustapa on tuttu.
+
+1. Yksi (pystyviiva)
+2. Nolla (rengas)
+3. Monta (haarukka)
 
 ![](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/6_symbolitulkinta.png)
 
