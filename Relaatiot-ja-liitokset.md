@@ -7,5 +7,27 @@ Yksi-yhteen relaatio on sallittu, mutta tekee tietokannasta monimutkaisemman kui
 
 ![Yksi-yhteen-relaatio](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/1_yksi-yhteen-liitos.png)
 
+> _Yhdellä asiakkaalla on yksi y-tunnus_
+
 Relaatio poistetaan ja sijoitetaan viiteavaintaulun sarakkeet perusavaintauluun
+
+![purettu-yksi-yhteen-liitos](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/2_purettu-yksi-yhteen-liitos.png)
+
+## Yksi-moneen
+Tämä on relaatio, jota tavoitellaan. Esimerkiksi asiakkaalla on monta yhteyshenkilöä. Yhteyshenkilöiden tiedot sijoitetaat omaan tauluun ja rivit kytketään asiakkaaseen viiteavaimen (foreign key) avulla.
+
+![yksi-moneen-liitos](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/3_yksi-moneen-liitos.png)
+
+> _Asiakkaalla on monta yhteyshenkilöä_
+
+## monta-moneen
+Monta-moneen-relaatio on kielletty. Se puretaan kahdeksi yksi-moneen-relaatioksi uuden taulun eli ns. välittävän käsitteen avulla.
+
+![monta-moneen-relaatio](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/4_monta-moneen-liitos.png)
+
+
+
+
+
+
 
