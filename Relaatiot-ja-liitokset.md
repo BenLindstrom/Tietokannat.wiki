@@ -7,3 +7,5 @@ Yksi-yhteen relaatio on sallittu, mutta tekee tietokannasta monimutkaisemman kui
 
 ![Yksi-yhteen-relaatio](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/1_yksi-yhteen-liitos.png)
 
+Relaatio poistetaan ja sijoitetaan viiteavaintaulun sarakkeet perusavaintauluun
+
