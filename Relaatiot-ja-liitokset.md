@@ -1,6 +1,10 @@
 # Relaatiot
 SQL-pohjaisissa tietokannoissa taulut liitetään toisiinsa relaatioiden avulla. Tämän tarkoituksena on varmistaa tietokanna tietojen järkevyys. Tästä käytetään nimitystä eheys (integrity). Tarkkaan ottaen taulujen yhteydessä puhutaan viite-eheydestä (referential integrity). Relaatiot syntyvät ns. normalisoinnin tuloksena  (normalization).
 
+Relaatiokaavion tulkinta
+
+
+
 
 ## Yksi-yhteen
 Yksi-yhteen relaatio on sallittu, mutta tekee tietokannasta monimutkaisemman kuin olisin tarpeen. Seuraavassa kuvassa yksi-yhteen relaatio.
@@ -24,6 +28,12 @@ Tämä on relaatio, jota tavoitellaan. Esimerkiksi asiakkaalla on monta yhteyshe
 Monta-moneen-relaatio on kielletty. Se puretaan kahdeksi yksi-moneen-relaatioksi uuden taulun eli ns. välittävän käsitteen avulla.
 
 ![monta-moneen-relaatio](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/4_monta-moneen-liitos.png)
+
+Seuraavassa kuvassa on esimerkki relaation purkamisesta kahdeksi yksi-moneen relaatioksi:
+
+![](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/5_valittavakasite.png)
+
+
 
 
 
