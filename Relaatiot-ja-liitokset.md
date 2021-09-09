@@ -3,7 +3,7 @@ SQL-pohjaisissa tietokannoissa taulut liitetään toisiinsa relaatioiden avulla.
 
 Relaatiokaavion tulkinta
 
-
+![](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/6_symbolitulkinta.png)
 
 
 ## Yksi-yhteen
