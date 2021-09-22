@@ -39,6 +39,13 @@ Seuraavassa kuvassa on esimerkki relaation purkamisesta kahdeksi yksi-moneen rel
 
 ![Välittäväkäsite](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/5_valittavakasite.png)
 
+## liitokset
+
+Kun tietokannasta halutaan tehdä kyselyitä (query), on oikean tulosjoukon (result set) saamiseksi kerrottava, millä tavalla taulut liittyvät toisiinsa. Joissakin tietokannan hallintajärjestelmissä relaatioiden perusteella tehdään automaattisesti liitokset eri taulujen välille. Useimmissa tapauksissa ohjelmoija, joka kirjoittaa kyselyä, joutuu määrittelemään liitosehdot käsin vastaamaan käsitemallin relaatioita. Perusliitostyypit ilmenevät seuraavasta taulukosta:
+
+| Liitos | Käyttötarkoitus | 
+|---|---| Sisäliitos  (inner join) | tulosjoukkoon tulevat ne rivit molemmista tauluista, joissa hakukriteeri on sama Ulkoliitos (outer join) | tulosjoukkoon tulee toisesta taulusta kaikki rivit ja toisesta joukosta ne, joissa hakukriteeri on sama Luonnollinen liitos (natural join) | kuten sisäliitos, mutta kriteerejä ei tarvitse kirjoittaa  ## Sisäliitos Yleisin ja tärkein taulujen välinen liitos. Tulosjoukkoon tulevat vain ne rivit, missä määriteltyjen sarakkeiden arvot ovat samat. Seuraavassa koodikatkelmassa on esimerkki vuokraustietokannasta:
+
 
 
 
