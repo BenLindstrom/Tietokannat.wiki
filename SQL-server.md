@@ -28,5 +28,5 @@ Sovelluskehitystä varten sallitaan tietokannan rakenteiden muuttaminen siten, e
 
 ![Designer-asetukset](https://github.com/BenLindstrom/Tietokannat/blob/main/docs/pictures/designer%20options.png)
 
-
+Poistetan valinta kohdasta `Prevent saving changes that require table re-creation`
 
