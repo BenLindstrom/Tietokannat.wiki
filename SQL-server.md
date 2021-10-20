@@ -9,7 +9,7 @@ Asennushakemisto | `C:\Program Files\Microsoft SQL Server\`
 Instanssinimi | `SQLExpress`
 Instanssi-ID | `SQLEXPRESS`
 Aakkostus | `Finnish_Swedish_CI_AS`
-Autentikaatio | Seka-autentikaatio (miex mode), pääkäyttäjä koneen Admin-tunnus
+Autentikaatio | Seka-autentikaatio (mixed mode), pääkäyttäjä koneen Admin-tunnus
 SA:n salasana | Q2werty
 Datahakemisto | `C:\Program Files\Microsoft SQL Server\MSSQL15.SQLEXPRESS\MSSQL\Data`
 Lokihakemisto | `C:\Program Files\Microsoft SQL Server\MSSQL15.SQLEXPRESS\MSSQL\Data`
