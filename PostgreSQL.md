@@ -12,7 +12,7 @@ Tietokantojen oletusaakkostus (locale) `Finnish, Finland`
 
 ###Stackbuilder komponentit
 Web-palvelun hakemisto C:\Program Files (x86)\edb\pem\httpd
- Apache portti 8080
+ Apache portti `8080`
  .NET-ajurien asennushakemisto C:\Program Files (x86)\PostgreSQL\Npgsql 
 JDBC-ajurin hakemisto: C:\Program Files (x86)\PostgreSQL\pgJDBC
 ODBC-ajurien hakemisto C:\Program Files\PostgreSQL\psqlODBC
