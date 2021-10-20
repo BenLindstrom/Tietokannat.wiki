@@ -16,4 +16,4 @@ Web-palvelun hakemisto C:\Program Files (x86)\edb\pem\httpd
  .NET-ajurien asennushakemisto C:\Program Files (x86)\PostgreSQL\Npgsql 
 JDBC-ajurin hakemisto: C:\Program Files (x86)\PostgreSQL\pgJDBC
 ODBC-ajurien hakemisto C:\Program Files\PostgreSQL\psqlODBC
-pgBouncer-portti 6432
+pgBouncer-portti `6432`
